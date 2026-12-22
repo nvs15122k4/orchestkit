@@ -1,7 +1,7 @@
 ---
 name: analytics
 license: MIT
-compatibility: "Claude Code 2.1.350+."
+compatibility: "Claude Code 2.1.351+."
 description: "OrchestKit usage analytics: agents, skills, hook timing, session replay. Use when reviewing usage, performance or costs."
 argument-hint: "[agents|models|skills|hooks|teams|session|cost|trends|summary|outcomes|telemetry]"
 context: inherit
